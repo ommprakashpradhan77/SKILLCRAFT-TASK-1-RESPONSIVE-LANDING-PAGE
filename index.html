@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nexus — Responsive Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">
+      <span class="logo-dot"></span>
+      NEXUS
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact" class="nav-cta">Get Started</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#work" class="mobile-link">Work</a>
+    <a href="#team" class="mobile-link">Team</a>
+    <a href="#contact" class="mobile-link mobile-cta">Get Started →</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Now Accepting New Clients — 2026
+      </div>
+      <h1>BUILD<br><em>BEYOND</em><br>LIMITS</h1>
+      <p class="hero-sub">
+        We craft digital experiences that push boundaries — from pixel-perfect interfaces to scalable systems that grow with your vision.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#work" class="btn btn-ghost">View Our Work</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">150+</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Awards Won</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card card-1">
+        <div class="card-icon">⚡</div>
+        <p>Performance First</p>
+      </div>
+      <div class="hero-card card-2">
+        <div class="card-icon">🎯</div>
+        <p>Precision Design</p>
+      </div>
+      <div class="hero-card card-3">
+        <div class="card-icon">🚀</div>
+        <p>Launch Ready</p>
+      </div>
+      <div class="hero-ring ring-outer"></div>
+      <div class="hero-ring ring-inner"></div>
+      <div class="hero-center-dot"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">Who We Are</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-heading">We are a <em>creative</em> studio obsessed with <em>craft</em></h2>
+          <p>Founded in 2025, Nexus is a multidisciplinary design and development studio. We don't just build websites — we build digital identities that resonate, convert, and endure.</p>
+          <p>strategists work as one cohesive unit to deliver work that is as beautiful as it is functional.</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:24px;">Work With Us</a>
+        </div>
+        <div class="about-visual">
+          <div class="about-box">
+            <div class="about-box-inner">
+              <div class="about-num">1</div>
+              <div class="about-desc">Years of Excellence</div>
+            </div>
+          </div>
+          <div class="about-box about-box-accent">
+            <div class="about-box-inner">
+              <div class="about-num">40+</div>
+              <div class="about-desc">Global Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-heading centered">Our <em>Services</em></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">01</div>
+          <h3>UI/UX Design</h3>
+          <p>Research-driven interfaces that delight users and drive measurable results. From wireframes to polished prototypes.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card featured">
+          <div class="service-icon">02</div>
+          <h3>Web Development</h3>
+          <p>Responsive, performant, and accessible web applications built with modern technologies and best practices.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">03</div>
+          <h3>Brand Identity</h3>
+          <p>Visual systems that communicate your values — logos, typography, color, and every touchpoint in between.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">04</div>
+          <h3>Motion & Animation</h3>
+          <p>Cinematic motion design that transforms static interfaces into living, breathing digital experiences.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">05</div>
+          <h3>Strategy & Growth</h3>
+          <p>Data-backed digital strategy that aligns your product roadmap with real business outcomes.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">06</div>
+          <h3>Maintenance & Support</h3>
+          <p>Ongoing care so your digital products stay fast, secure, and ahead of the competition.</p>
+          <div class="service-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WORK ── -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-heading">Selected <em>Work</em></h2>
+      <div class="work-grid">
+        <div class="work-item work-item-large">
+          <div class="work-img wi-1"></div>
+          <div class="work-info">
+            <span class="work-tag">Branding + Web</span>
+            <h3>Aether Finance</h3>
+            <p>Full rebrand and platform redesign for a FinTech startup.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <div class="work-img wi-2"></div>
+          <div class="work-info">
+            <span class="work-tag">web App</span>
+            <h3>Pulse Health</h3>
+            <p>Wellness tracking app with 200k+ downloads.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <div class="work-img wi-3"></div>
+          <div class="work-info">
+            <span class="work-tag">E-commerce</span>
+            <h3>Drift Studio</h3>
+            <p>Luxury streetwear DTC storefront & identity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+        
+
+  <!-- ── CONTACT ── -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-bg-text">HELLO</div>
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-heading centered">Ready to <em>Build?</em></h2>
+      <p class="contact-sub">Drop us a line and let's talk about your next big idea.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" autocomplete="off" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About Your Project</label>
+          <textarea id="message" rows="5" placeholder="We want to build a..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-dot"></span>
+        NEXUS
+      </a>
+      <p class="footer-copy">© 2026 Nexus Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Twitter</a>
+        <a href="#">Dribbble</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
